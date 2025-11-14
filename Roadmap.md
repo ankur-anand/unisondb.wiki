@@ -5,4 +5,6 @@
 * Add LWW merge API for multi-writer sync
 * Consensus-lite control plane for coordination
 * Operational tooling improvements
+* Unison CLI
+* Encryption at Rest
 * Documentation updates
